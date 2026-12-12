@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/Dnagoor/leetcodequestions/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/Dnagoor/leetcodequestions/tree/master/0283-move-zeroes) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Dnagoor/leetcodequestions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0542-01-matrix](https://github.com/Dnagoor/leetcodequestions/tree/master/0542-01-matrix) |
 | [0605-can-place-flowers](https://github.com/Dnagoor/leetcodequestions/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Dnagoor/leetcodequestions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Dnagoor/leetcodequestions/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Dnagoor/leetcodequestions/tree/master/0200-number-of-islands) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Dnagoor/leetcodequestions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Dnagoor/leetcodequestions/tree/master/0301-remove-invalid-parentheses) |
+| [0542-01-matrix](https://github.com/Dnagoor/leetcodequestions/tree/master/0542-01-matrix) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Dnagoor/leetcodequestions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Dnagoor/leetcodequestions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Dnagoor/leetcodequestions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/Dnagoor/leetcodequestions/tree/master/0085-maximal-rectangle) |
 | [0130-surrounded-regions](https://github.com/Dnagoor/leetcodequestions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Dnagoor/leetcodequestions/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Dnagoor/leetcodequestions/tree/master/0542-01-matrix) |
 | [0835-image-overlap](https://github.com/Dnagoor/leetcodequestions/tree/master/0835-image-overlap) |
 | [1267-count-servers-that-communicate](https://github.com/Dnagoor/leetcodequestions/tree/master/1267-count-servers-that-communicate) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Dnagoor/leetcodequestions/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -293,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/Dnagoor/leetcodequestions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/Dnagoor/leetcodequestions/tree/master/0131-palindrome-partitioning) |
 | [0392-is-subsequence](https://github.com/Dnagoor/leetcodequestions/tree/master/0392-is-subsequence) |
+| [0542-01-matrix](https://github.com/Dnagoor/leetcodequestions/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/Dnagoor/leetcodequestions/tree/master/0678-valid-parenthesis-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/Dnagoor/leetcodequestions/tree/master/0907-sum-of-subarray-minimums) |
 | [0940-distinct-subsequences-ii](https://github.com/Dnagoor/leetcodequestions/tree/master/0940-distinct-subsequences-ii) |
