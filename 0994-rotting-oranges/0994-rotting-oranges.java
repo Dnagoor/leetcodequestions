@@ -10,7 +10,7 @@ class Solution {
             for(int j=0;j<m;j++){
                 if(vis[i][j]==0 && grid[i][j]==2){
                     q.add(new pair(i,j,0));
-                    vis[i][j]=2;
+                    vis[i][j]=1;
                 }
                 else {if(grid[i][j]==1) cntFresh++;}
             }
@@ -31,7 +31,7 @@ class Solution {
                 int nc = c + dirCol[i];
 
                 if(nr < n && nr>=0 && nc < m && nc >=0 && vis[nr][nc]==0 && grid[nr][nc]==1){
-                    vis[nr][nc]=2;
+                    vis[nr][nc]=1;
                     q.add(new pair(nr,nc,tm+1));
                     cnt++;// find the number of fresh converted into rotten
                 }
