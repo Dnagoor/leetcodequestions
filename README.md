@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Dnagoor/leetcodequestions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Dnagoor/leetcodequestions/tree/master/1844-replace-all-digits-with-characters) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Dnagoor/leetcodequestions/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Dnagoor/leetcodequestions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Dnagoor/leetcodequestions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dnagoor/leetcodequestions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/Dnagoor/leetcodequestions/tree/master/2301-match-substring-after-replacement) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/Dnagoor/leetcodequestions/tree/master/1510-stone-game-iv) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Dnagoor/leetcodequestions/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1872-stone-game-viii](https://github.com/Dnagoor/leetcodequestions/tree/master/1872-stone-game-viii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Dnagoor/leetcodequestions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Dnagoor/leetcodequestions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Dnagoor/leetcodequestions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Dnagoor/leetcodequestions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
