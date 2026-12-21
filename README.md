@@ -242,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Dnagoor/leetcodequestions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/Dnagoor/leetcodequestions/tree/master/0301-remove-invalid-parentheses) |
 | [0542-01-matrix](https://github.com/Dnagoor/leetcodequestions/tree/master/0542-01-matrix) |
+| [0547-number-of-provinces](https://github.com/Dnagoor/leetcodequestions/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Dnagoor/leetcodequestions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Dnagoor/leetcodequestions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Dnagoor/leetcodequestions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/Dnagoor/leetcodequestions/tree/master/0547-number-of-provinces) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Dnagoor/leetcodequestions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Dnagoor/leetcodequestions/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Dnagoor/leetcodequestions/tree/master/2097-valid-arrangement-of-pairs) |
@@ -358,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Dnagoor/leetcodequestions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Dnagoor/leetcodequestions/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Dnagoor/leetcodequestions/tree/master/0543-diameter-of-binary-tree) |
+| [0547-number-of-provinces](https://github.com/Dnagoor/leetcodequestions/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Dnagoor/leetcodequestions/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Dnagoor/leetcodequestions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Dnagoor/leetcodequestions/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -380,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Dnagoor/leetcodequestions/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Dnagoor/leetcodequestions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Dnagoor/leetcodequestions/tree/master/0200-number-of-islands) |
+| [0547-number-of-provinces](https://github.com/Dnagoor/leetcodequestions/tree/master/0547-number-of-provinces) |
 | [1020-number-of-enclaves](https://github.com/Dnagoor/leetcodequestions/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/Dnagoor/leetcodequestions/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/Dnagoor/leetcodequestions/tree/master/1267-count-servers-that-communicate) |
